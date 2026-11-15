@@ -15,9 +15,8 @@
 ### About me
 
 - Finishing a **B.S. in Software Engineering** at UNCW (December 2026)
-- I build **native desktop apps, backend services and AI tooling**, and sometimes the same app in two stacks to see what each one does well
+- I build **native desktop apps, backend services and whatever I think will be cool**
 - **U.S. Air Force veteran** (6 years)
-- Currently building **ConPlans**, my senior capstone for client Essential Personnel
 
 ---
 
