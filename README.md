@@ -93,7 +93,7 @@ Greenfield Electron desktop app for UNCW Women's Soccer covering video ingestion
 
 ---
 
-### Tech stack
+### Tech Stack Then
 
 <div align="center">
 
@@ -110,10 +110,15 @@ Greenfield Electron desktop app for UNCW Women's Soccer covering video ingestion
 
 </div>
 
+### Tech Stack Now
+<div align="center">
+  <picture><img width="30%" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@latest/icons/claudecode-color.svg"></picture>
+</div>
+
 ---
 
 <div align="center">
 
-<sub>Thanks for stopping by! The best way to reach me is <a href="https://www.linkedin.com/in/amcnutt1996">LinkedIn</a> or <a href="mailto:amcnutt1996@gmail.com">email</a>.</sub>
+<sub>Thanks for stopping by! The best way to reach me is <a href="https://www.linkedin.com/in/amcnutt1996">LinkedIn</a> or <a href="https://www.gregoryandrew.dev">my website</a>.</sub>
 
 </div>
