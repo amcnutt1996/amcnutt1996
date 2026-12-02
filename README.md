@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Gregory
+# Hi, I'm Greg
 
 **Software Engineer** · Native Desktop · Backend · AI Tooling
 
