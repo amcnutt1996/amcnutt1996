@@ -31,7 +31,7 @@
 
 Small, low-power Spotify player and remote with a native GUI and a CLI in one binary. Plays locally through Spotify Soloist, controls any Spotify Connect device, and idles at about 0% CPU. Ships notarized macOS builds plus Docker-built Windows and Linux releases.
 
-<picture><img src="https://img.shields.io/badge/C11-A8B9CC?style=flat-square&logo=c&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/libcurl-073551?style=flat-square"/></picture> <picture><img src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white"/></picture>
+<picture><img src="https://img.shields.io/badge/C11-A8B9CC?style=flat-square&logo=c&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/Raven%20GUI-555555?style=flat-square"/></picture> <picture><img src="https://img.shields.io/badge/Vulkan-AC162C?style=flat-square&logo=vulkan&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/libcurl-073551?style=flat-square"/></picture> <picture><img src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white"/></picture>
 
 </td>
 <td width="50%" valign="top">
