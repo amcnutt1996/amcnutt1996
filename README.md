@@ -59,7 +59,7 @@ Conference planning platform for Essential Personnel's marketing and sales teams
 <td width="50%" valign="top">
 
 #### Pikit AI
-<sub>FULL-STACK · TEAM OF 4 · SUMMER & FALL 2026</sub>
+<sub>FULL-STACK · TEAM OF 3 · SUMMER & FALL 2026</sub>
 
 Multi-tenant platform for home builders: white-labeled builder sites, QR codes that lead buyers to home tours, and lead capture. I'm the **top committer**: I set up the stack, subdomain routing with per-tenant theming, CI and Vercel deploys, and an AI PR reviewer that runs as its own GitHub App, and built the **builder admin MVP**.
 
@@ -86,18 +86,6 @@ AI study workspace. Uploaded course documents are chunked, embedded into pgvecto
 Greenfield Electron desktop app for UNCW Women's Soccer covering video ingestion, tagging, clipping and playback. As a **founding engineer** I built the Electron foundation and core video features, designed the AWS Lambda + S3 upload/download pipeline, and rebuilt the Cognito auth.
 
 <picture><img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/></picture> <picture><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square"/></picture> <picture><img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square"/></picture>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [Idle Knight Escape](https://github.com/tyler-relyter/IdleKnightEscape)
-<sub>GAME · TEAM OF 4 · FALL 2025</sub>
-
-2D top-down Java game. I was the **top committer** and built the player character (sprite animation, movement, controls), the combat/damage logic, and the player's integration into the game loop.
-
-<picture><img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/></picture> <picture><img src="https://img.shields.io/badge/libGDX-E74A45?style=flat-square"/></picture> <picture><img src="https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white"/></picture>
 
 </td>
 </tr>
